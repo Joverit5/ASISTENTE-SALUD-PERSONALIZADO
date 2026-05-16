@@ -1,0 +1,12 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY services/simulator/requirements.txt /app/requirements.txt
+RUN pip install --no-cache-dir -r /app/requirements.txt
+
+COPY services/simulator/app /app/app
+
+ENV PYTHONUNBUFFERED=1
+
+CMD ["python", "-m", "app.main"]

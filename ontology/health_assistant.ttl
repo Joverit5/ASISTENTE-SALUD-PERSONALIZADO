@@ -1,0 +1,43 @@
+@prefix : <http://example.org/health#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:HealthAssistantOntology a owl:Ontology .
+
+:User a owl:Class .
+:Condition a owl:Class .
+:Medication a owl:Class .
+:WearableMetric a owl:Class .
+:Activity a owl:Class .
+:Recommendation a owl:Class .
+:RiskAssessment a owl:Class .
+
+:hasCondition a owl:ObjectProperty ;
+  rdfs:domain :User ;
+  rdfs:range :Condition .
+
+:hasMedication a owl:ObjectProperty ;
+  rdfs:domain :User ;
+  rdfs:range :Medication .
+
+:hasMetric a owl:ObjectProperty ;
+  rdfs:domain :User ;
+  rdfs:range :WearableMetric .
+
+:hasRecommendation a owl:ObjectProperty ;
+  rdfs:domain :User ;
+  rdfs:range :Recommendation .
+
+:hasRiskAssessment a owl:ObjectProperty ;
+  rdfs:domain :User ;
+  rdfs:range :RiskAssessment .
+
+:activityLabel a owl:DatatypeProperty ;
+  rdfs:domain :Activity ;
+  rdfs:range xsd:string .
+
+:riskScore a owl:DatatypeProperty ;
+  rdfs:domain :RiskAssessment ;
+  rdfs:range xsd:decimal .
