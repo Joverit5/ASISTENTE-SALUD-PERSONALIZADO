@@ -1,0 +1,30 @@
+POSTGRES_USER=health
+POSTGRES_PASSWORD=health
+POSTGRES_DB=health
+POSTGRES_HOST=db
+POSTGRES_PORT=5432
+DATABASE_URL=postgresql+psycopg://health:health@db:5432/health
+
+REDIS_HOST=redis
+REDIS_PORT=6379
+
+USER_URL=http://user-service:8002
+INGEST_URL=http://ingest-service:8001
+ANALYSIS_URL=http://analysis-api:8003
+RECO_URL=http://recommendation-service:8004
+NOTIFY_URL=http://notification-service:8005
+
+MODEL_PATH=/app/models/har_inertial_model.pkl
+
+FRONTEND_ORIGIN=http://localhost:8080
+
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=joveritfive@gmail.com
+SMTP_PASSWORD=kdfa wwqt zoen jlwq
+SMTP_FROM="ASP <joveritfive@gmail.com>"
+
+SIMULATOR_USER_EMAIL=joveritfive@gmail.com
+SIMULATOR_USER_NAME=Prueba
+SIMULATOR_INTERVAL_SEC=0.25
+SIMULATOR_CREATE_USER=true
